@@ -1,0 +1,15 @@
+{
+  "name": "settlement-bot",
+  "version": "1.0.0",
+  "description": "Telegram group settlement bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:safew": "node src/safew-runtime.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.6.2",
+    "telegraf": "^4.16.3"
+  }
+}

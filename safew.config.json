@@ -1,0 +1,8 @@
+{
+  "SAFEW_BOT_TOKEN": "",
+  "SAFEW_PUBLIC_URL": "",
+  "SAFEW_PORT": 3013,
+  "SAFEW_BIND_IP4": "127.0.0.1",
+  "SAFEW_WEBHOOK_MODE": false,
+  "SAFEW_API_BASE": "https://api.safew.org"
+}

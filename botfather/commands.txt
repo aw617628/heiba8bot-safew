@@ -1,0 +1,4 @@
+帮助 - 查看使用说明
+service - 联系客服
+summary - 查看今日账单
+rate - 设置汇率，如 /rate 6.95
